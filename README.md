@@ -1,24 +1,45 @@
-### Sup World! Welcome
+# Natnael Eskinder
 
-I'm Natnael Eskinder. I design and build solutions for repetitive tasks. I specialize in software development. I love innovation, creating something new, and solving real people's problems. I'm early in my career, so most of the problems I have solved are my own for now. Surely, we'll grow into solving the world's problems using the power of the mind (not AI).
+**Full-stack engineer in Addis Ababa.** I ship production products — web, mobile, and AI — not student demos.
 
-### Interesting facts
+[natnaelesk.com](https://natnaelesk.com) · [GitHub](https://github.com/natnaelesk) · [LinkedIn](https://www.linkedin.com/in/natnaelesk)
 
-- I don't use Arch, btw 
-- I'm a Cursor Ambassador
-- I love community work
-- Introvert, but most of the time I do extrovert stuff (weird)
-- Love collaboration 
-- Still learning
+---
 
-### Now you owe me a star on one of my favorite projects and open sources
+## Shipped
 
-- **[AutoJobs](https://github.com/natnaelesk/job-auto-applier)** — by far the project I'm most proud of. It helped me land my 2nd job very easily. It's an automation tool built on multiple agents. The first 4 agents collect job posts from different Telegram channels, filter the ones that suit me best, add them to Notion, and polish my CVs. So at some point in the day I just sit down, start the 5th agent, it takes me to the link, I fill the form and upload my CV — done. The 6th agent scans my Gmail for potential replies and tells me. So cool. I built it with the Cursor SDK and Python. Absolute banger.
+| Product | What it is |
+| --- | --- |
+| **[Suuq](https://natnaelesk.com)** | Marketplace — web + iOS + Android, live on both stores |
+| **Hawkeye** | Kenyan government accountability platform |
+| **Agunta** | Ranks first on Google for its name |
 
-- **[DeskExercise](https://github.com/natnaelesk/deskExercise)** — this is my favorite project. I made it because I sit for very long hours. It's a desktop app that reminds you to get up and exercise, but deeper: it can block usage, customize the timing, all of that. Nothing crazy — just a 2-hour vibe-coded project. I love it because of how useful it is for me.
+---
 
-- **[Hiriya Chatbot](https://github.com/natnaelesk/hiriya_ChatBot)** — this is the project I'm still mad at for not being in production. It's a smart chatbot for Ambo University with a vector database and RAG system to pull knowledge. Me and my team put a lot of work into that knowledge base — basically everything about the university: offices, workflows, city navigation, campus navigation, recommendations. Just a cool project.
+## Stack
 
-- **[YouTube Automation](https://github.com/natnaelesk/youtube-automation)** — love this one because it was the first project I got scammed by a client on (stupid me). I built it in a public repo and the client ditched me. Never mind — still love it. Cool project. It uses an LLM (Grok) to analyze YouTube videos and tell if there's a sponsor in the video or on the channel.
+Python · JavaScript / TypeScript · Django / FastAPI / Node · React / React Native · PostgreSQL / Supabase
 
-Piss out. Don't look at my GitHub push history before 2026.
+AI when it fits: LangChain, RAG pipelines
+
+---
+
+## Roles
+
+- **Senior Software Developer** — MMI Kenya (remote) · Sep 2025 – present
+- **Full-stack** — Hawkeye Africa · Feb – Jul 2026
+- **B.Sc. Computer Science** — Ambo University · Mar 2026 · CGPA 3.65 / 4.0
+- **A2SV** alum · **Cursor Ambassador**
+
+---
+
+## Selected open source
+
+- **[job-auto-applier](https://github.com/natnaelesk/job-auto-applier)** — Multi-agent job pipeline: Telegram scan → match → tailored CVs → Notion → human-orchestrated apply → Gmail follow-ups
+- **[deskExercise](https://github.com/natnaelesk/deskExercise)** — Windows desk-break timer and tray app with usage blocking and custom schedules
+- **[hiriya_ChatBot](https://github.com/natnaelesk/hiriya_ChatBot)** — RAG chatbot for Ambo University (campus knowledge, workflows, navigation)
+- **[youtube-automation](https://github.com/natnaelesk/youtube-automation)** — Sponsor detection across YouTube channels and videos (Django API + LLM)
+
+---
+
+*Building at [natnaelesk.com](https://natnaelesk.com)*
