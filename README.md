@@ -1,24 +1,72 @@
-### Sup World! Welcome
+<div align="left">
 
-I'm Natnael Eskinder. I design and build solutions for repetitive tasks. I specialize in software development. I love innovation, creating something new, and solving real people's problems. I'm early in my career, so most of the problems I have solved are my own for now. Surely, we'll grow into solving the world's problems using the power of the mind (not AI).
+<pre>
+░▒▓▌ ═══ WELCOME I'M ═══ ▐▓▒░
 
-### Interesting facts
+███╗   ██╗ █████╗ ████████╗███╗   ██╗ █████╗ ███████╗██╗     
+████╗  ██║██╔══██╗╚══██╔══╝████╗  ██║██╔══██╗██╔════╝██║     
+██╔██╗ ██║███████║   ██║   ██╔██╗ ██║███████║█████╗  ██║     
+██║╚██╗██║██╔══██║   ██║   ██║╚██╗██║██╔══██║██╔══╝  ██║     
+██║ ╚████║██║  ██║   ██║   ██║ ╚████║██║  ██║███████╗███████╗
+╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝╚══════╝
+</pre>
 
-- I don't use Arch, btw 
-- I'm a Cursor Ambassador
-- I love community work
-- Introvert, but most of the time I do extrovert stuff (weird)
-- Love collaboration 
-- Still learning
+<p>
+  <img src="https://img.shields.io/badge/Full--Stack-000000?style=for-the-badge" alt="Full-Stack"/>
+  <img src="https://img.shields.io/badge/Addis%20Ababa-0a7ea4?style=for-the-badge" alt="Addis Ababa"/>
+  <img src="https://img.shields.io/badge/Cursor%20Ambassador-111827?style=for-the-badge" alt="Cursor Ambassador"/>
+</p>
 
-### Now you owe me a star on one of my favorite projects and open sources
+<p>
+  <a href="https://natnaelesk.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="32" alt="Portfolio"/></a>
+  <a href="https://github.com/natnaelesk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="32" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/natnaelesk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn"/></a>
+</p>
 
-- **[AutoJobs](https://github.com/natnaelesk/job-auto-applier)** — by far the project I'm most proud of. It helped me land my 2nd job very easily. It's an automation tool built on multiple agents. The first 4 agents collect job posts from different Telegram channels, filter the ones that suit me best, add them to Notion, and polish my CVs. So at some point in the day I just sit down, start the 5th agent, it takes me to the link, I fill the form and upload my CV — done. The 6th agent scans my Gmail for potential replies and tells me. So cool. I built it with the Cursor SDK and Python. Absolute banger.
+</div>
 
-- **[DeskExercise](https://github.com/natnaelesk/deskExercise)** — this is my favorite project. I made it because I sit for very long hours. It's a desktop app that reminds you to get up and exercise, but deeper: it can block usage, customize the timing, all of that. Nothing crazy — just a 2-hour vibe-coded project. I love it because of how useful it is for me.
+---
 
-- **[Hiriya Chatbot](https://github.com/natnaelesk/hiriya_ChatBot)** — this is the project I'm still mad at for not being in production. It's a smart chatbot for Ambo University with a vector database and RAG system to pull knowledge. Me and my team put a lot of work into that knowledge base — basically everything about the university: offices, workflows, city navigation, campus navigation, recommendations. Just a cool project.
+Full-stack engineer in Addis Ababa. I ship real products — web, mobile, and AI — from first sketch to live users.
 
-- **[YouTube Automation](https://github.com/natnaelesk/youtube-automation)** — love this one because it was the first project I got scammed by a client on (stupid me). I built it in a public repo and the client ditched me. Never mind — still love it. Cool project. It uses an LLM (Grok) to analyze YouTube videos and tell if there's a sponsor in the video or on the channel.
+**Suuq** — marketplace on web + iOS + Android, live on both stores  
+**Hawkeye** — Kenyan government accountability platform  
+**Agunta** — ranks first on Google for its name
 
-Piss out. Don't look at my GitHub push history before 2026.
+---
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,django,fastapi,nodejs,react,postgres" alt="Python, JavaScript, TypeScript, Django, FastAPI, Node, React, Postgres"/>
+</p>
+
+Python · JS / TS · Django / FastAPI / Node · React / React Native · Postgres / Supabase  
+AI when it fits: LangChain, RAG
+
+---
+
+### Now
+
+**Senior Software Developer** — MMI Kenya (remote) · since Sep 2025  
+**Full-stack** — Hawkeye Africa · Feb–Jul 2026  
+**B.Sc. Computer Science** — Ambo University · Mar 2026 · 3.65 / 4.0  
+A2SV alum · Cursor Ambassador
+
+---
+
+### Open source
+
+**[job-auto-applier](https://github.com/natnaelesk/job-auto-applier)** — multi-agent job pipeline: Telegram scan, match, tailored CVs, Notion, apply, Gmail follow-ups  
+
+**[deskExercise](https://github.com/natnaelesk/deskExercise)** — Windows desk-break timer with usage blocking and custom schedules  
+
+**[hiriya_ChatBot](https://github.com/natnaelesk/hiriya_ChatBot)** — RAG chatbot for Ambo University campus knowledge  
+
+**[youtube-automation](https://github.com/natnaelesk/youtube-automation)** — sponsor detection across YouTube channels and videos
+
+---
+
+<div align="center">
+  <sub>More at <a href="https://natnaelesk.com"><b>natnaelesk.com</b></a></sub>
+</div>
