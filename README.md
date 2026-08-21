@@ -42,7 +42,6 @@ Senior Software Developer at MMI Kenya (remote, since Sep 2025). Full-stack at H
 
 ## Featured
 
-- **[job-auto-applier](https://github.com/natnaelesk/job-auto-applier)** — multi-agent job pipeline (Telegram → match → CVs → Notion → apply → Gmail)
 - **[deskExercise](https://github.com/natnaelesk/deskExercise)** — Windows desk-break timer with usage blocking
 - **[hiriya_ChatBot](https://github.com/natnaelesk/hiriya_ChatBot)** — RAG chatbot for Ambo University
 - **[youtube-automation](https://github.com/natnaelesk/youtube-automation)** — YouTube sponsor detection (Django + LLM)
