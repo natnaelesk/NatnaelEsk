@@ -14,7 +14,7 @@
 
 <br />
 
-Hey, I'm **Natnael** — a full-stack and AI engineer shipping web platforms, cross-platform mobile apps, and AI-powered tools. Most of my production codebases are private; the pinned repositories below serve as public architecture overviews of what's inside.
+Hey, I'm **Natnael** — an A2SV-trained full-stack and AI engineer shipping production web platforms, cross-platform mobile apps, and AI-powered tools. From event and ticketing infrastructure at [Tibeb Events](https://tibebevents.com) to cross-border marketplaces and automated developer workflows, I focus on fast, reliable software built for real users at scale. Most of my production codebases are private, so the pinned repositories below serve as public architecture overviews of what's inside.
 
 <br />
 
@@ -32,7 +32,7 @@ Hey, I'm **Natnael** — a full-stack and AI engineer shipping web platforms, cr
 
 <p align="center">
   <a href="https://leetcode.com/u/natnael_esk">
-    <img src="assets/leetcode.svg" alt="LeetCode stats — 385 solved (175 Easy, 176 Medium, 34 Hard), Rank ~355k via A2SV" width="100%" />
+    <img src="assets/leetcode.svg" alt="LeetCode stats — 390 solved (174 Easy, 181 Medium, 35 Hard), Rank 353,044 via A2SV" width="100%" />
   </a>
 </p>
 
