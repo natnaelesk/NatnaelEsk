@@ -1,9 +1,7 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img alt="NAT. — Natnael Eskinder" src="assets/header-dark.svg" width="100%" />
-  </picture>
+  <a href="https://natnaelesk.com">
+    <img src="assets/header-dark.svg" alt="NAT. — Natnael Eskinder, Full-Stack &amp; AI Engineer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -22,11 +20,7 @@ Hey, I'm **Natnael** — an A2SV-trained full-stack and AI engineer shipping pro
 
 <p align="center">
   <a href="https://natnaelesk.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg" />
-      <img alt="Toolkit — Grok Build, Grok Bot, Claude Code, Hermes, Flutter, React Native, React, TypeScript, Node.js, Python, Django, FastAPI, Laravel, PostgreSQL, Supabase, Docker, Vercel, Render, Linux, GitHub" src="assets/toolkit-dark.svg" width="100%" />
-    </picture>
+    <img src="assets/toolkit-dark.svg" alt="Toolkit — Grok Build, Grok Bot, Claude Code, Hermes, Flutter, React Native, React, TypeScript, Node.js, Python, Django, FastAPI, Laravel, PostgreSQL, Supabase, Docker, Vercel, Render, Linux, GitHub" width="100%" />
   </a>
 </p>
 
@@ -34,20 +28,12 @@ Hey, I'm **Natnael** — an A2SV-trained full-stack and AI engineer shipping pro
 
 <p align="center">
   <a href="https://leetcode.com/u/natnael_esk">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/leetcode-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/leetcode-light.svg" />
-      <img alt="LeetCode stats — 390 solved (174 Easy, 181 Medium, 35 Hard), Rank 353,044 via A2SV" src="assets/leetcode-dark.svg" width="100%" />
-    </picture>
+    <img src="assets/leetcode-dark.svg" alt="LeetCode stats — 390 solved (174 Easy, 181 Medium, 35 Hard), Rank 353,044 via A2SV" width="100%" />
   </a>
 </p>
 
 #### GitHub Snapshot
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
-    <img alt="GitHub activity and language snapshot" src="assets/stats-dark.svg" width="100%" />
-  </picture>
+  <img src="assets/stats-dark.svg" alt="GitHub activity and language snapshot" width="100%" />
 </p>
