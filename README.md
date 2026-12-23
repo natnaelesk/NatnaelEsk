@@ -12,23 +12,17 @@
   </samp>
 </p>
 
-<br />
-
 Hey, I'm **Natnael** — an A2SV-trained full-stack and AI engineer shipping production web platforms, cross-platform mobile apps, and AI-powered tools. From event and ticketing infrastructure at [Tibeb Events](https://tibebevents.com) to cross-border marketplaces and automated developer workflows, I focus on fast, reliable software built for real users at scale. Most of my production codebases are private, so the pinned repositories below serve as public architecture overviews of what's inside.
 
-<br />
+#### Toolkit
 
-### Toolkit
-
-<p align="left">
+<p align="center">
   <a href="https://natnaelesk.com">
     <img src="https://skillicons.dev/icons?i=py,django,fastapi,ts,react,laravel,nodejs,postgres,docker,linux,git&theme=dark" alt="Toolkit icons" />
   </a>
 </p>
 
-<br />
-
-### Algorithms & Problem Solving
+#### Algorithms &amp; Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/u/natnael_esk">
@@ -36,9 +30,7 @@ Hey, I'm **Natnael** — an A2SV-trained full-stack and AI engineer shipping pro
   </a>
 </p>
 
-<br />
-
-### GitHub Snapshot
+#### GitHub Snapshot
 
 <p align="center">
   <img src="assets/stats.svg" alt="GitHub activity and language snapshot" width="100%" />
