@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://natnaelesk.com">
-    <img src="assets/header-dark.svg" alt="NAT. — Natnael Eskinder, Full-Stack &amp; AI Engineer" width="100%" />
+    <img src="assets/banner-v2.svg" alt="NAT. — Natnael Eskinder, Full-Stack &amp; AI Engineer" width="100%" />
   </a>
 </p>
 
