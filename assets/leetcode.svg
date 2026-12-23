@@ -1,64 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 168" width="900" height="168" fill="none">
-  <defs>
-    <radialGradient id="lcGlow" cx="11%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#FFA116" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#FFA116" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
-  <rect width="900" height="168" rx="14" fill="#0D1117"/>
-  <rect width="900" height="168" rx="14" fill="url(#lcGlow)"/>
-  <rect x="0.75" y="0.75" width="898.5" height="166.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
+  <rect width="900" height="168" rx="16" fill="#F6F4EE"/>
+  <rect x="0.75" y="0.75" width="898.5" height="166.5" rx="15.25" stroke="#D4CFC3" stroke-width="1.5"/>
 
   <!-- Left: Circular solved ring -->
   <g transform="translate(96, 84)">
-    <circle r="49" stroke="#21262D" stroke-width="7.5"/>
-    <circle r="49" stroke="#00B8A3" stroke-width="7.5" stroke-linecap="round"
+    <circle r="49" stroke="#E5E0D5" stroke-width="8"/>
+    <circle r="49" stroke="#0F9D8A" stroke-width="8" stroke-linecap="round"
             stroke-dasharray="130 308" transform="rotate(-90)"/>
-    <circle r="49" stroke="#FFC01E" stroke-width="7.5" stroke-linecap="round"
+    <circle r="49" stroke="#D99B00" stroke-width="8" stroke-linecap="round"
             stroke-dasharray="136 308" stroke-dashoffset="-137" transform="rotate(-90)"/>
-    <circle r="49" stroke="#FF375F" stroke-width="7.5" stroke-linecap="round"
+    <circle r="49" stroke="#DC264E" stroke-width="8" stroke-linecap="round"
             stroke-dasharray="25 308" stroke-dashoffset="-280" transform="rotate(-90)"/>
 
-    <text y="5" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800">390</text>
-    <text y="23" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">SOLVED</text>
+    <text y="5" text-anchor="middle" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800">390</text>
+    <text y="23" text-anchor="middle" fill="#6E6A60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.8">SOLVED</text>
   </g>
 
   <!-- Center: Title + balanced difficulty bars -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="184" y="42" fill="#F0F6FC" font-size="17" font-weight="700">LeetCode</text>
-    <text x="270" y="42" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">@natnael_esk</text>
+    <text x="184" y="42" fill="#111111" font-size="17" font-weight="700">LeetCode</text>
+    <text x="270" y="42" fill="#6E6A60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">@natnael_esk</text>
   </g>
 
   <g transform="translate(184, 66)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
-    <!-- Easy -->
-    <text x="0" y="12" fill="#00B8A3" font-weight="600">Easy</text>
-    <text x="72" y="12" fill="#F0F6FC" font-weight="700">174</text>
-    <rect x="114" y="3" width="336" height="8" rx="4" fill="#21262D"/>
-    <rect x="114" y="3" width="150" height="8" rx="4" fill="#00B8A3"/>
+    <text x="0" y="12" fill="#0F9D8A" font-weight="700">Easy</text>
+    <text x="72" y="12" fill="#111111" font-weight="700">174</text>
+    <rect x="114" y="3" width="336" height="8" rx="4" fill="#E5E0D5"/>
+    <rect x="114" y="3" width="150" height="8" rx="4" fill="#0F9D8A"/>
 
-    <!-- Medium -->
-    <text x="0" y="42" fill="#FFC01E" font-weight="600">Medium</text>
-    <text x="72" y="42" fill="#F0F6FC" font-weight="700">181</text>
-    <rect x="114" y="33" width="336" height="8" rx="4" fill="#21262D"/>
-    <rect x="114" y="33" width="156" height="8" rx="4" fill="#FFC01E"/>
+    <text x="0" y="42" fill="#B88200" font-weight="700">Medium</text>
+    <text x="72" y="42" fill="#111111" font-weight="700">181</text>
+    <rect x="114" y="33" width="336" height="8" rx="4" fill="#E5E0D5"/>
+    <rect x="114" y="33" width="156" height="8" rx="4" fill="#D99B00"/>
 
-    <!-- Hard -->
-    <text x="0" y="72" fill="#FF375F" font-weight="600">Hard</text>
-    <text x="72" y="72" fill="#F0F6FC" font-weight="700">35</text>
-    <rect x="114" y="63" width="336" height="8" rx="4" fill="#21262D"/>
-    <rect x="114" y="63" width="31" height="8" rx="4" fill="#FF375F"/>
+    <text x="0" y="72" fill="#DC264E" font-weight="700">Hard</text>
+    <text x="72" y="72" fill="#111111" font-weight="700">35</text>
+    <rect x="114" y="63" width="336" height="8" rx="4" fill="#E5E0D5"/>
+    <rect x="114" y="63" width="31" height="8" rx="4" fill="#DC264E"/>
   </g>
 
-  <!-- Right column: stacked balanced meta cards -->
-  <line x1="666" y1="24" x2="666" y2="144" stroke="#21262D" stroke-width="1.5"/>
+  <!-- Right column: stacked paper metric cards -->
+  <line x1="666" y1="24" x2="666" y2="144" stroke="#DED9CD" stroke-width="1.5"/>
 
-  <rect x="692" y="24" width="176" height="52" rx="10" fill="#161B22" stroke="#21262D"/>
-  <text x="708" y="43" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.6">GLOBAL RANK</text>
-  <text x="708" y="64" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">353,044</text>
+  <rect x="692" y="24" width="176" height="52" rx="11" fill="#EFECE4" stroke="#D4CFC3"/>
+  <text x="708" y="43" fill="#6E6A60" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.6">GLOBAL RANK</text>
+  <text x="708" y="64" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700">353,044</text>
 
-  <rect x="692" y="88" width="176" height="52" rx="10" fill="#161B22" stroke="#21262D"/>
-  <text x="708" y="107" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.6">TRAINING</text>
-  <text x="708" y="128" fill="#C6FF3D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">A2SV</text>
-  <text x="852" y="127" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">↗</text>
+  <rect x="692" y="88" width="176" height="52" rx="11" fill="#E2FC91" stroke="#C5DF6D"/>
+  <text x="708" y="107" fill="#3D4C12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.6">TRAINING</text>
+  <text x="708" y="128" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">A2SV</text>
+  <text x="852" y="127" text-anchor="end" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">↗</text>
 </svg>
