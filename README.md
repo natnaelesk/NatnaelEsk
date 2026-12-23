@@ -1,15 +1,8 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" alt="NAT. — Natnael Eskinder" width="100%" />
+</p>
 
-<pre>
-███╗   ██╗ █████╗ ████████╗
-████╗  ██║██╔══██╗╚══██╔══╝
-██╔██╗ ██║███████║   ██║
-██║╚██╗██║██╔══██║   ██║
-██║ ╚████║██║  ██║   ██║   ██╗
-╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝   ╚═╝
-</pre>
-
-<p>
+<p align="center">
   <samp>
     <a href="https://natnaelesk.com">natnaelesk.com</a> ·
     <a href="https://linkedin.com/in/natnaelesk">linkedin</a> ·
@@ -18,21 +11,24 @@
   </samp>
 </p>
 
-</div>
+<br />
+
+Hey, I'm **Natnael**. I design and ship full-stack web applications, cross-platform mobile apps, and AI-powered tools. Most of my production codebases are private — the pinned repositories below serve as public architecture overviews of what's inside.
 
 <br />
 
-Hey, I'm **Natnael** — a full-stack and AI engineer based in Addis Ababa, Ethiopia. I build web and mobile products, AI-powered tools, and developer communities. Most of my production codebases are private, so the pinned repos below serve as public overviews of what's inside.
+### Toolkit
 
-**Building**
-- **[Tibeb Events](https://tibebevents.com)** — Founder & Full-Stack Engineer. Event pages, ticketing, QR check-in, and hackathon judging built for Ethiopia.
-- **Mobile & Web Products** — Shipped [Suuq](https://github.com/natnaelesk/suuq-app) (Somali marketplace) and [WorldSomaliBiz](https://github.com/natnaelesk/worldsomalibiz) across web, iOS, and Android.
-- **AI & Automation** — RAG assistants ([Hiriya](https://github.com/natnaelesk/hiriya_ChatBot)), Groq-powered sponsor detection ([YouTube Automation](https://github.com/natnaelesk/youtube-automation)), and developer tooling.
+<p align="left">
+  <a href="https://natnaelesk.com">
+    <img src="https://skillicons.dev/icons?i=py,django,fastapi,ts,react,laravel,nodejs,postgres,docker,linux,git&theme=dark" alt="Toolkit icons" />
+  </a>
+</p>
 
-**Community**
-- **[IDEEZA](https://www.linkedin.com/company/makeideeza/)** — Global Community Lead, running builder cohorts and maker events.
-- **[Grok Build](https://www.linkedin.com/company/grok-build/) Ambassador & [Hack The Box](https://www.linkedin.com/company/hackthebox/) Meetup Host** — Organizing AI hackathons and technical workshops across Ethiopia.
+<br />
 
-**Stack**
+### Snapshot
 
-`Python` · `Django` · `FastAPI` · `TypeScript` · `React` · `React Native` · `Laravel` · `PostgreSQL` · `Docker`
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub activity and language snapshot" width="100%" />
+</p>
