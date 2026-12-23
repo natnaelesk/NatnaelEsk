@@ -35,14 +35,14 @@
   <circle cx="760" cy="110" r="4.5" fill="#C6FF3D"/>
 
   <!-- Status pill -->
-  <rect x="44" y="34" width="212" height="26" rx="13" fill="#161B22" stroke="#30363D"/>
+  <rect x="44" y="34" width="248" height="26" rx="13" fill="#161B22" stroke="#30363D"/>
   <circle cx="60" cy="47" r="4" fill="#C6FF3D"/>
-  <text x="72" y="51.5" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">ADDIS ABABA · UTC+3</text>
+  <text x="72" y="51.5" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">FULL-STACK &amp; AI ENGINEER</text>
 
   <!-- Main NAT. wordmark -->
   <text x="42" y="138" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="-3">NAT<tspan fill="#C6FF3D">.</tspan></text>
 
   <!-- Accent divider + subtitle -->
   <rect x="44" y="156" width="120" height="2.5" rx="1.25" fill="url(#accentLine)"/>
-  <text x="44" y="184" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Natnael Eskinder  ·  Full-Stack &amp; AI Engineer</text>
+  <text x="44" y="184" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Natnael Eskinder  ·  Web, Mobile &amp; AI Systems</text>
 </svg>
