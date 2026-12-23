@@ -18,7 +18,7 @@ Hey, I'm **Natnael** — an A2SV-trained full-stack and AI engineer shipping pro
 
 <p align="center">
   <a href="https://natnaelesk.com">
-    <img src="https://skillicons.dev/icons?i=py,django,fastapi,ts,react,laravel,nodejs,postgres,docker,linux,git&theme=light" alt="Toolkit icons" />
+    <img src="assets/toolkit.svg" alt="Toolkit — Grok Build, Grok Bot, Claude Code, Hermes, Flutter, React Native, React, TypeScript, Node.js, Python, Django, FastAPI, Laravel, PostgreSQL, Supabase, Docker, Vercel, Render, Linux, GitHub" width="100%" />
   </a>
 </p>
 
